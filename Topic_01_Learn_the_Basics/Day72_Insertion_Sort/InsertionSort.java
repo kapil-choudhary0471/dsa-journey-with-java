@@ -1,3 +1,5 @@
+package Topic_01_Learn_the_Basics.Day72_Insertion_Sort;
+
 class InsertionSort {
     public int[] insertionSort(int[] nums) {
         for(int i=0;i<nums.length-1;i++){

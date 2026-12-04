@@ -1,3 +1,5 @@
+package Topic_01_Learn_the_Basics.Day70_Selection_Sort;
+
 class SelectionSort{
     public int[] selectionSort(int[] nums) {
         for(int i=0;i<nums.length;i++){

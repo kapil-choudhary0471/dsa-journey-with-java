@@ -1,3 +1,5 @@
+package Topic_01_Learn_the_Basics.Day71_Bubble_Sort;
+
 class BubbleSort {
     public int[] bubbleSort(int[] nums) {
         for(int i=nums.length-1;i>0;i--){
