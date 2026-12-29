@@ -92,15 +92,50 @@ The goal is simple:
 | 63 | Binary Search | Find Floor and Ceil | Medium | ✅ |
 | 64 | Binary Search | Find First and Last Position | Medium | ✅ |
 | 65 | Binary Search | Search in Rotated Sorted Array | Medium | ✅ |
+| 66 | Binary Search | Search in Rotated Sorted Array II | Medium | ✅ |
+| 67 | Binary Search | Single Element in a Sorted Array | Medium | ✅ |
+| 68 | Binary Search | Floor Square Root of a Number | Easy | ✅ |
+| 69 | Binary Search | Find the Nth Root of a Number | Medium | ✅ |
+| 70 | Sorting | Selection Sort | Easy | ✅ |
+| 71 | Sorting | Bubble Sort | Easy | ✅ |
+| 72 | Sorting | Insertion Sort | Easy | ✅ |
+| 73 | Recursion | Sum of First N Natural Numbers Using Recursion | Easy | ✅ |
+| 74 | Recursion | Factorial of a Number Using Recursion | Easy | ✅ |
+| 75 | Recursion | Sum of Array Elements Using Recursion | Easy | ✅ |
+| 76 | Recursion | Bubble Sort Using Recursion | Medium | ✅ |
+| 77 | Recursion | Insertion Sort Using Recursion | Medium | ✅ |
+| 78 | Arrays | Intersection of Two Arrays | Easy | ✅ |
+| 79 | Arrays | Maximum Subarray Sum (Kadane's Algorithm) | Medium | ✅ |
+| 80 | Binary Search | Pow(x, n) / Binary Exponentiation | Medium | ✅ |
+| 81 | Arrays | Rotate Matrix 90 Degrees Clockwise | Medium | ✅ |
+| 82 | Arrays | Row with Maximum Number of 1s | Medium | ✅ |
+| 83 | Binary Search | Search in a 2D Matrix (Linear Search) | Medium | ✅ |
+| 84 | Binary Search | Search in a 2D Matrix (Binary Search on Each Row) | Medium | ✅ |
+| 85 | Binary Search | Find Peak Element in a 2D Matrix | Hard | ✅ |
+| 86 | Binary Search | Find Median in a Row-Wise Sorted Matrix | Hard | ✅ |
+| 87 | Strings | Remove Outermost Parentheses | Easy | ✅ |
+| 88 | Strings | Maximum Nesting Depth of Parentheses | Easy | ✅ |
+| 89 | Strings | Roman to Integer | Easy | ✅ |
+| 90 | Strings | String to Integer (atoi) | Medium | ✅ |
+| 91 | Strings | Valid Anagram | Easy | ✅ |
+| 92 | Strings | Sort Characters by Frequency | Medium | ✅ |
+| 93 | Strings | Reverse String | Easy | ✅ |
+| 94 | Strings | Longest Common Prefix | Easy | ✅ |
+| 95 | Strings | Isomorphic Strings | Easy | ✅ |
+| 96 | Recursion | Reverse String Using Recursion | Easy | ✅ |
+| 97 | Recursion | Check Palindrome String Using Recursion | Easy | ✅ |
+| 98 | Recursion | Check Prime Number Using Recursion | Easy | ✅ |
+| 99 | Recursion | Reverse Array Using Recursion | Easy | ✅ |
+| 100 | Arrays | Check if Array Is Sorted | Easy | ✅ |
 
 ---
 
 # 📊 Current Statistics
 
-- **Problems Solved:** 65
-- **Current Day:** 65
-- **Current Streak:** 🔥 65 Days
-- **Longest Streak:** 🔥 65 Days
+- **Problems Solved:** 100
+- **Current Day:** 100
+- **Current Streak:** Not tracked
+- **Longest Streak:** Not tracked
 
 ---
 
@@ -122,12 +157,12 @@ For every problem, I try to:
 # 📚 Topics
 
 - [x] Learn the Basics
-- [ ] Sorting
-- [ ] Arrays
-- [ ] Binary Search
-- [ ] Strings
+- [x] Sorting
+- [x] Arrays
+- [x] Binary Search
+- [x] Strings
 - [ ] Linked List
-- [ ] Recursion
+- [x] Recursion
 - [ ] Bit Manipulation
 - [ ] Stack & Queue
 - [ ] Sliding Window & Two Pointer
@@ -155,7 +190,7 @@ For every problem, I try to:
 - [x] 🎯 7 Days
 - [x] 🎯 30 Days
 - [x] 🎯 50 Days
-- [ ] 🎯 100 Days
+- [x] 🎯 100 Days
 - [ ] 🎯 180 Days
 - [ ] 🏆 365 Days
 
