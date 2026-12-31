@@ -33,7 +33,7 @@ public class MergeSort {
         nums1=divide(nums1,0,nums1.length-1);
         
         nums2=divide(nums2,0,nums2.length-1);
-        return merge(nums,nums1,nums2);
+        return merge(merge,nums1,nums2);
     }
     public int[] merge(int[] merge,int[] nums1,int[] nums2){
         int i=0;
