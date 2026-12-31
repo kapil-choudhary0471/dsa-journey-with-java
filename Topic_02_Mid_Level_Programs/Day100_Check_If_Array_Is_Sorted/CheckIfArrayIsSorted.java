@@ -1,4 +1,4 @@
-package Topic_01_Learn_the_Basics.Day100_Check_If_Array_Is_Sorted;
+package Topic_02_Mid_Level_Programs.Day100_Check_If_Array_Is_Sorted;
 
 import java.util.ArrayList;
 
